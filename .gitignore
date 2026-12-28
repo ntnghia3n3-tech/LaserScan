@@ -1,0 +1,12 @@
+# Du lieu nguoi dung (tao ra khi chay chuong trinh)
+config.json
+last_recipe.json
+recipes/
+runs/
+*.tmp
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Hinh xem truoc do tools/plan_demo.py tao ra
+*.png
